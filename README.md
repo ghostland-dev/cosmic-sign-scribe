@@ -1,12 +1,20 @@
 # Cosmic Sign Scribe
 
-Astrology sign reading generator.
+Daily horoscope for the twelve zodiac signs.
+
+**[Open the live demo](https://ghostland-dev.github.io/cosmic-sign-scribe/)**
+
+![Screenshot of Cosmic Sign Scribe](docs/screenshot.png)
+
+The interface is in French.
 
 ## Features
 
-- Single-page React app
+- Zodiac sign selector
+- Daily reading for the chosen sign
+- Light and dark themes
 
-## Tech Stack
+## Tech stack
 
 - Vite
 - React
@@ -16,7 +24,7 @@ Astrology sign reading generator.
 - TanStack Query
 - React Router
 
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/ghostland-dev/cosmic-sign-scribe.git
@@ -31,15 +39,10 @@ Other scripts:
 - `npm run lint`: eslint .
 - `npm run preview`: vite preview
 
-## Deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fghostland-dev%2Fcosmic-sign-scribe)
-
-Click the button to deploy your own copy on Vercel in one step.
-
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
